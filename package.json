@@ -1,0 +1,28 @@
+{
+  "name": "swapx-trading-bot",
+  "version": "1.0.0",
+  "description": "SwapX自动交易机器人",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "bot": "node trading-bot.js",
+    "bot:sim": "node trading-bot.js --simulation",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "swapx",
+    "trading",
+    "bot",
+    "dex"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@swapx-lib/sdk-core": "latest",
+    "@swapx-lib/v2-sdk": "latest",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0",
+    "jsbi": "3.2.5",
+    "xlsx": "^0.18.5"
+  }
+}
